@@ -71,3 +71,7 @@ Cookie 来源按 `--cookie`、`KUN_COOKIES`、`KUN_COOKIE` 的顺序优先选用
 - 当天已签到会跳过重复请求；如果状态查询不可用，签到接口返回的
   `ALREADY_EXISTS`（HTTP 409）也会视为成功
 - Cookie 失效、接口变更及其他真实错误仍会使任务失败
+
+## 许可证
+
+本项目采用 [WTFNMFPL](LICENSE)（Do What The Fuck You Want To But It's Not My Fault Public License，第 1 版）。

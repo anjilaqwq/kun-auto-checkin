@@ -74,4 +74,4 @@ Cookie 来源按 `--cookie`、`KUN_COOKIES`、`KUN_COOKIE` 的顺序优先选用
 
 ## 许可证
 
-本项目采用 [WTFNMFPL](LICENSE)（Do What The Fuck You Want To But It's Not My Fault Public License，第 1 版）。
+本项目采用 [WTFNMFPL](LICENSE)（Do What The Fuck You Want To But It's Not My Fault Public License，第 1 版）。,
